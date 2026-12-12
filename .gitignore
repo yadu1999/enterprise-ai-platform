@@ -1,0 +1,24 @@
+# Python environments
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment secrets
+.env
+.env.*
+
+# IDE files
+.vscode/
+
+# Local model files
+models/
+
+# Local datasets and generated data
+datasets/private/
+experiments/output/
+
+# Logs
+*.log
